@@ -1,0 +1,11 @@
+.DS_Store
+bin/
+obj/
+.vs/
+.idea/
+.env
+*.user
+*.suo
+storage/database/*.db
+storage/database/*.db-*
+storage/logs/*.log
